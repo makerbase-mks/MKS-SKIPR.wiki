@@ -1,9 +1,9 @@
 Welcome to the MKS-SKIPR wiki!
 
-#1. Product Brief
+# 1. Product Brief
 MKS SKIPR is an integrated seven-axis motherboard launched by Makerbase for running Klipper firmware. The motherboard integrates the SOC running the Klipper host and the MCU responsible for executing specific machine actions, which meets the use of most 3d printers.
 
-##1.1 Features and advantages
+## 1.1 Features and advantages
 1. The SOC uses Rockchip's 4-core Cortex-A53 architecture RK3328 with Armbian system to run the Klipper host perfectly;
 2. The MCU uses the STM32F407VET6 of the Cortex-M4 architecture, with a main frequency of 168Mhz, which can easily control various machine actions;
 3. Retain the rich interface resources of MKS PI [with 1GBytes of DDR3 memory, support HDMI screen interface, PI-TS35 screen interface, provide wired Ethernet port, 3-way USB interface (can be externally connected to the main control board, USB wireless network card, USB camera) , U disk, USB keyboard and mouse, etc.];
