@@ -1,4 +1,4 @@
-Welcome to the MKS-SKIPR wiki!
+mks skipr V1.0 User Manual
 
 # 1. Product Brief
 MKS SKIPR is an integrated seven-axis motherboard launched by Makerbase for running Klipper firmware. The motherboard integrates the SOC running the Klipper host and the MCU responsible for executing specific machine actions, which meets the use of most 3d printers.
@@ -15,33 +15,33 @@ MKS SKIPR is an integrated seven-axis motherboard launched by Makerbase for runn
 9. Design a back EMF energy absorption circuit to protect the stepper drive module
 10. The Z+ interface can independently set the voltage selection to adapt to different types of PROBE
 
-##1.2 Wiring diagram
+## 1.2 Wiring diagram
 
 
 ![20220722153439](https://user-images.githubusercontent.com/56996793/180390283-9d4f5b66-5d59-4312-9df9-75b7bc8bc6e0.jpg)
 
-##1.3 Dimensions
+## 1.3 Dimensions
 Motherboard Dimensions:
 ![size](https://user-images.githubusercontent.com/56996793/180388411-6243b347-4658-48c8-8ed3-e27908747329.jpg)
 
-#2. Download and flash image 
+# 2. Download and flash image 
 
-* image files download link: 
+ *image files download link: 
+https://drive.google.com/drive/folders/1tTuSvF9OL2qtPXElau8YOXn2sWbdxa9e?usp=sharing
 
 *balenaEtcher v1.5 and above Download link:
-
-##2.1 Prepare
-
+ https://www.balena.io/etcher/
+## 2.The Prepare to flash image files
 *A TF  card not less than 8G or EMMC module 
 *TF card reader or EMMC flash tool
-*PC with windows operating system installed
+*PC with windows system 
 *USB network card or network cable
 *Type_C cable
 
 
 
  
-##2.2 Flash image to  TF card
+## 2.2 Flash image to  TF card
 
 1) Insert the formatted TF card into the card reader, and insert the card reader into the computer
 2) Unzip the downloaded image file
@@ -50,87 +50,99 @@ Motherboard Dimensions:
 4) Run balenaEtcher
 
 
-5) Import the decompressed image file
+5) Import the image file
 
+![image](https://user-images.githubusercontent.com/56996793/180392955-d2c403a4-b4ef-4fe0-b1ad-d643b243b2e9.png)
 
 
 
 6) Select TF card
 
+![image](https://user-images.githubusercontent.com/56996793/180392985-151350b5-2de9-484d-aebe-ffc1b1ea03f7.png)
 
 
 
 7) Click to start flash
 
+![image](https://user-images.githubusercontent.com/56996793/180393020-8994081c-aaea-4989-8b5b-4eef441c9dca.png)
 
 8) Insert the TF card to the socket of MKS SKIPR
 
 
 
 
-##2.3 Flash image to EMMC
+## 2.3 Flash image to EMMC
 Install the EMMC module to the EMMC flash module, insert it into the usb card reader, connect it to the computer, and then follow the flash steps of the TF card 
 
-#3. Network connection
+# 3. Network connection
 
-##3.1 WiFi connect
+## 3.1 WiFi connect
 1. Install the USB wireless network card to the usb interface on the motherboard
 2. After flash image ,the TF card or EMMC module Separate a 255M partition , open the partition, find the wpa_supplicant-wlan0.conf file, and open the file to configure the wifi name and password.
 
+![image](https://user-images.githubusercontent.com/56996793/180394428-41850e28-818d-4c54-ba6b-5428ee52265c.png)
 
+![image](https://user-images.githubusercontent.com/56996793/180394505-1b304368-1271-4479-99dd-0abca984736e.png)
 
 3. Install the TF card or EMMC module to the motherboard, power on,if with a screen, you can check the ip in the "Setting" → "Network" interface of the screen, if there is no screen, you can view it in the network router management interface, or you can Send the command “ip a” to view in Putty.
 
 
-##3.2 Network cable connect
+## 3.2 Connect the network cable to the motherboard
 1. Connect the network cable to network port of the motherboard
 2. After the motherboard is powered on, you can view the ip in the "Setting" → "Network" interface of the screen if it has a screen. If there is no screen, you can view it in the router management interface of the network, or you can send the command "ip a" in Putty to view it. 
 
 
-#4.Putty 
-1 Use the Type_c cable to connect to the host_USBl of the motherboard, power the motherboard, check the com port in the device manager of the computer, and then open Putty
-2 Select the com port, set the baudrate to 1500000, and click Open to open the connection
+#4. Putty 
+1. Use the Type_c cable to connect to the host_USBl of the motherboard, power the motherboard, check the com port in the device manager of the computer, and then open Putty
+2. Select the com port, set the baudrate to 1500000, and click Open to open the connection
+![image](https://user-images.githubusercontent.com/56996793/180394347-aa5e1760-e837-469f-8e5e-02f40d987aba.png)
 
 
-3 Enter the following interface and click the "ENTER "key
+3. Enter the following interface and click the "ENTER "key
 
+![image](https://user-images.githubusercontent.com/56996793/180394791-566c2ddb-424f-4184-a024-f39d78d6c5f6.png)
 
 
 4 Then enter account: mks, password: makerbase
 
 
+![image](https://user-images.githubusercontent.com/56996793/180394928-d02c2199-fa69-43da-89e0-dcc09b7b9f88.png)
 
 
 
 #5. SSH 
-1 Download and install Xshell software, Xshell6Portable download address: https://www.netsarang.com/zh/free-for-home-school/
-2 Open the Xshell software and establish a new session
+1. Download and install Xshell software, Xshell6Portable download address: https://www.netsarang.com/zh/free-for-home-school/
+2. Open the Xshell software and establish a new session
+
+![image](https://user-images.githubusercontent.com/56996793/180395193-0cea3435-8fc2-4697-8880-5e8949f71ea2.png)
 
 
 
 
-
-3 Then click connect
-
-
-
-
-4 click the newly created session connection,  enter password "Makerbase"  
+3. Then click connect
 
 
 
 
-#6. MKS PI_TS35 
+4. click the newly created session connection,  enter password "Makerbase"  
+
+
+
+
+# 6. MKS PI_TS35 
 Connect the TS35 screen cable to the SPI interface on the PI, after startup, the printer can be operated on the screen.
  
+![image](https://user-images.githubusercontent.com/56996793/180396298-784774e7-a852-441e-96c1-ce77e6f813de.png)
 
-#7.  ADXL345 
+
+# 7.  ADXL345 
   The connection between MKS PI and ADXL345 is as follows:
 
+![image](https://user-images.githubusercontent.com/56996793/180396763-bc4c4e8c-faf7-4f19-990b-8d3f32684001.png)
 
 
 TFhe acceleration calculation library and the dependent library installed by default, no additional configuration , just configure the ADXL345 and test position parameters in the printer.cfg
-7.1 Configure adxl345 in the printer.cfg, copy the following parameters to the printer.cfg
+#7.1 Configure adxl345 in the printer.cfg, copy the following parameters to the printer.cfg
 [mcu-rpi]
 serial: /tmp/klipper_host_mcu
 
@@ -138,19 +150,19 @@ serial: /tmp/klipper_host_mcu
 cs_pin: rpi:None
 spi_bus: spidev0.2
 
-send the command  "ACCELEROMETER_QUERY" after the web interface does not report an error:
+send the command  "ACCELEROMETER_QUERY" after the web interface does not report an error.
 
 
 if software and hardware are installed normally, and the acceleration sensor data can be received. The data is similar to the following:
 Recv: // adxl345 values ​​(x, y, z): 430.619210, 831.432400, 8718.156800...
 
-7.2 Configure the test position of adxl345
+#7.2 Configure the test position of adxl345
 [resonance_tester]
 accel_chip: adxl345
 probe_points:
 115, 115, 20 # an example
 
-7.3 Test acceleration and configure input_shaper data
+#7.3 Test acceleration and configure input_shaper data
 Before the test, increase the acceleration configuration of the printer (you can change it to a smaller value after the test)
 [printer]
 max_accel: 7000
@@ -170,20 +182,19 @@ shaper_freq_y = 37.5
 
 
 
-#8 USB camera 
+# 8 USB camera 
 The default image file has already installed MJPG-Streamer. You only need to configure the camera parameters on the fluidd webpage. The configuration items are as follows:
-1. On the web interface, go to Configuration Items → Select Camera → Add Camera
+1. Enter the setting item on the web interface →  camera → add cameras
+
+![image](https://user-images.githubusercontent.com/56996793/180397529-adff5ca2-2cda-484a-a780-e0aa8e26c716.png)
 
 
 
-
-
-2. Enable the camera → configure the camera name → select the video type as MJPEG video stream, then save it, and return to the main interface to view the image.
-
+2.Enable camera → configure camera name → streamtype select MJPEG video stream, then save, return to the main interface to view the image.
 
 
 
-##10.1 X, Y, Z, E motor parameter configuration
+## 10.1 X, Y, Z, E motor parameter configuration
 1. X and Y axis pulse settings, only need to set the subdivision, the perimeter of the synchronous wheel, and the number of pulses for the motor to make one revolution.
 
 
