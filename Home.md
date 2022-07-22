@@ -16,8 +16,9 @@ MKS SKIPR is an integrated seven-axis motherboard launched by Makerbase for runn
 10. The Z+ interface can independently set the voltage selection to adapt to different types of PROBE
 
 ##1.2 Wiring diagram
-![Uploading 20220722153439.jpg…]()
 
+
+![20220722153439](https://user-images.githubusercontent.com/56996793/180390283-9d4f5b66-5d59-4312-9df9-75b7bc8bc6e0.jpg)
 
 ##1.3 Dimensions
 Motherboard Dimensions:
