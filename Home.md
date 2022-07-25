@@ -201,6 +201,7 @@ The default image file has already installed MJPG-Streamer. You only need to con
 ![image](https://user-images.githubusercontent.com/56996793/180740315-aef9d6aa-43fa-4b1c-909d-650842f24676.png)
 
 2. TMC2225 normal mode 16 subdivision jumpers
+![image](https://user-images.githubusercontent.com/56996793/180741693-513981f6-e432-4656-ac47-ea37a6b99938.png)
 
 
 3. A4988 16 subdivision jumper
