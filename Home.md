@@ -194,88 +194,23 @@ The default image file has already installed MJPG-Streamer. You only need to con
 
 
 
-## 10.1 X, Y, Z, E motor parameter configuration
-1. X and Y axis pulse settings, only need to set the subdivision, the perimeter of the synchronous wheel, and the number of pulses for the motor to make one revolution.
 
 
-2. The pulse setting of the Z-axis motor, the pulse setting of the Z-axis motor is divided into two cases. When the Z-axis of the machine is a screw, the parameter of the circumference of the synchronous wheel is set as the lead of the screw. When the Z-axis is the synchronous wheel and the screw When a belt is used, then the Z axis is set to the circumference of the synchronous pulley and the gear ratio.
-
-
-
-
-
-4. Extruder pulse setting. When the extruder gear has no gear ratio, it is enough to set the perimeter of the extruder secondary gear. When the extruder with gear ratio is used, the gear ratio needs to be set.
-
-
-
-##10.2 Home enstop
- The limit pins of X and Y are PA14 and PA15 respectively, the limit of Zmin is PB15, and the limit of Zmax is PB14. Invert the level and add it before the pin! .
-
-
-##10.3 Home Direction 
-When the direction of zeroing is towards the smallest direction, homing_positive_dir: false, when the direction of zeroing is towards the largest direction, homing_positive_dir: true
-
-
-
-##10.4 TMC driver UART mode 
-Remove the # in front of the TMC driver to configure it as uart mode, otherwise it will shield the TMC UART
-
-
-
-
-#310.5 Machine Type 
-The machine types are cartesian (general model), corexy (corexy model), and delta (delta model), which are set according to your own machine.
-
-##10.6 Manual Leveling 
-Add the position of each point for manual leveling in the configuration file
-[bed_screws]
-screw1: 20,20
-screw2: 20,290
-screw3:290,20
-screw4: 290,290
-
-
-
-##10.7 Auto Leveling  (Sensor is 3Dtouch)
-1. Signal configuration, the white line is the 3dtouch signal line, the yellow line is the 3dtouch servo control line), the servo control line is connected to the PB14/PB15 interface on the main board, and the signal line is connected to the PA8 of the main board.
-
-
-
-
-##10.8 Auto-leveling (sensor is PL08N)
-1. Signal configuration, the signal is connected to the z_min interface PB15 on the motherboard.
-
-
-Note: [bltouch] and [probe] cannot be configured at the same time, only one of them can be selected during configuration.
-
-##10.9 Automatic Leveling Probe Point 
-Configure the position of each point for auto-leveling in the configuration file
-
-
-##10.10 z_safe_homing 
-Add the configuration of z_safe_homing to the configuration file,
-[safe_z_home]
-home_xy_position: 115,115 # x, y zero position
-speed: 100
-z_hop: 10 # Move up 10mm
-z_hop_speed: 5
-
-You need to change enstop_pin to z_virtual_enstop in the leveling configuration item of stepper_z
-[stepper_z]
-endstop_pin:probe:z_virtual_endstop
-
-
-#11 Drive jumper
+# 9 Drive jumper
 1. TMC2208, 2209, 2226 normal mode 16 subdivision jumpers
+![image](https://user-images.githubusercontent.com/56996793/180740315-aef9d6aa-43fa-4b1c-909d-650842f24676.png)
 
 2. TMC2225 normal mode 16 subdivision jumpers
+![image](https://user-images.githubusercontent.com/56996793/180740398-f7cbc825-87e0-47eb-a4f9-9c4550324365.png)
 
 3. A4988 16 subdivision jumper
+![image](https://user-images.githubusercontent.com/56996793/180740442-d7c702da-31e5-40dc-bbb5-765b21a5f990.png)
 
 4. TMC drives the UART mode jumper
 
+![image](https://user-images.githubusercontent.com/56996793/180740496-7549dbed-f353-40de-b664-2eb2ec0ce6fa.png)
 
-#12. FAQ
+#10. FAQ
 1. Operation reset on the Fluidd interface (or the parameters are restored to the original parameters after the configuration file is saved and restarted) cannot be reset
 Solution: You can add configuration in the configuration file [mcu]: restart_method: command, as follows:
 
