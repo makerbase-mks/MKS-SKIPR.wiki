@@ -201,11 +201,9 @@ The default image file has already installed MJPG-Streamer. You only need to con
 ![image](https://user-images.githubusercontent.com/56996793/180740315-aef9d6aa-43fa-4b1c-909d-650842f24676.png)
 
 2. TMC2225 normal mode 16 subdivision jumpers
-![image](https://user-images.githubusercontent.com/56996793/180740398-f7cbc825-87e0-47eb-a4f9-9c4550324365.png)
+
 
 3. A4988 16 subdivision jumper
-![image](https://user-images.githubusercontent.com/56996793/180740872-9ed655be-7c4f-4161-a0c4-161e9abd32a1.png)
-
 
 4. TMC drives the UART mode jumper
 
