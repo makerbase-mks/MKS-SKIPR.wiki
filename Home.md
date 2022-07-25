@@ -213,7 +213,7 @@ The default image file has already installed MJPG-Streamer. You only need to con
 
 ![image](https://user-images.githubusercontent.com/56996793/180740496-7549dbed-f353-40de-b664-2eb2ec0ce6fa.png)
 
-#10. FAQ
+# 10. FAQ
 1. Operation reset on the Fluidd interface (or the parameters are restored to the original parameters after the configuration file is saved and restarted) cannot be reset
 Solution: You can add configuration in the configuration file [mcu]: restart_method: command, as follows:
 
